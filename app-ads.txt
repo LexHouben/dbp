@@ -1,0 +1,11 @@
+# app-ads.txt voor Dagelijkse BreinPuzzel (gratis versie met Google AdMob)
+# ----------------------------------------------------------------------
+# LET OP: PLACEHOLDER. Vervang pub-0000000000000000 door je ECHTE Google
+# AdMob publisher-id (te vinden in AdMob → Instellingen → Account-informatie,
+# formaat: pub-XXXXXXXXXXXXXXXX) vóór publicatie. Zie docs/99_handoff.md.
+#
+# Dit bestand moet bereikbaar zijn op:
+#   https://lexhouben.github.io/dagelijksebreinpuzzel-privacy/app-ads.txt
+# en de developer-website in de Play Console / App Store Connect moet naar
+# dezelfde host wijzen.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
